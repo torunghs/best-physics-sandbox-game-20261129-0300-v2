@@ -1,8 +1,8 @@
 # RUNTUH! Bengkel Jembatan
 
-[![make.fun bounty](https://make.fun/api/competitions/best-physics-sandbox-game-20261129-0300/badge.svg)](https://make.fun/c/best-physics-sandbox-game-20261129-0300)
-[![entry rank](https://make.fun/api/competitions/best-physics-sandbox-game-20261129-0300/entries/github/torunghs/best-physics-sandbox-game-20261129-0300-v2/badge.svg)](https://make.fun/c/best-physics-sandbox-game-20261129-0300)
-[![reward](https://make.fun/api/competitions/best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/c/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/torunghs/best-physics-sandbox-game-20261129-0300-v2/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/torunghs/best-physics-sandbox-game-20261129-0300-v2/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 RUNTUH! Bengkel Jembatan — sandbox fisika berbahasa Indonesia: bangun jembatan dari kayu, baja, dan tali di atas jurang sungai dengan mesin verlet buatan sendiri, lalu uji dengan bola 50 kg, angin, gempa, dan gravitasi rendah.
 
